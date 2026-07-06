@@ -37,20 +37,11 @@ export default function Contact() {
 
           <div className="flex items-center justify-center gap-8">
             <a
-              href="https://linkedin.com/in/laura-acevedo-g"
+              href="https://github.com/Lau0003"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-sm text-gray-500 hover:text-gray-800 transition-colors"
             >
-              {/* <Linkedin size={18} />
-              LinkedIn
-            </a>
-            <a
-              href="https://github.com/laura-acevedo-g"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 text-sm text-gray-500 hover:text-gray-800 transition-colors"
-            > */}
               <GitBranch size={18} />
               GitHub
             </a>

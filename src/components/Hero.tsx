@@ -48,7 +48,7 @@ export default function Hero() {
             </div>
 
             <div className="flex items-center gap-5">
-              <a href="https://github.com/laura-acevedo-g" target="_blank" rel="noopener noreferrer"
+              <a href="https://github.com/Lau0003" target="_blank" rel="noopener noreferrer"
                 style={{ color: "#9CA3AF" }}
                 onMouseEnter={e => (e.currentTarget.style.color = "#111827")}
                 onMouseLeave={e => (e.currentTarget.style.color = "#9CA3AF")}

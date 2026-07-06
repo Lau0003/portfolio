@@ -8,7 +8,7 @@ const projects = [
       "Accessibility platform for real-time translation between spoken language and Colombian Sign Language. I built the full web platform, frontend, backend API, and model integration, and also developed the CNN–LSTM that powers the recognition. Part of an active research project at Universidad de Antioquia.",
     tags: ["Next.js", "FastAPI", "TensorFlow", "OpenCV", "MediaPipe", "Scrum"],
     highlight: true,
-    github: "https://github.com/laura-acevedo-g",
+    github: "https://github.com/Lau0003",
   },
   {
     category: "Automation & Integrations",
@@ -17,7 +17,7 @@ const projects = [
       "Automation flows connecting platforms and reducing manual work: API integrations, LLM-assisted data processing, database sync across systems, and agent pipelines built with n8n and Python.",
     tags: ["n8n", "Python", "LLM APIs", "PostgreSQL", "MongoDB"],
     highlight: false,
-    github: "https://github.com/laura-acevedo-g",
+    github: "https://github.com/Lau0003",
   },
   {
     category: "Computer Vision",
@@ -26,7 +26,7 @@ const projects = [
       "Two computer vision models, one optimized for accuracy and one for deployment constraints, that classify avocado quality from images. Built end-to-end with evaluation across precision, recall, and F1.",
     tags: ["scikit-learn", "CNN", "OpenCV", "Python", "Pandas"],
     highlight: false,
-    github: "https://github.com/laura-acevedo-g",
+    github: "https://github.com/Lau0003",
   },
   {
     category: "Bioinformatics & ML",
@@ -35,7 +35,7 @@ const projects = [
       "ML model to identify new therapeutic applications for probiotic drugs using supervised learning on molecular interaction data. The biology background changed how I approached feature selection.",
     tags: ["scikit-learn", "PCA", "Bioinformatics", "Pandas"],
     highlight: false,
-    github: "https://github.com/laura-acevedo-g",
+    github: "https://github.com/Lau0003",
   },
 ];
 
